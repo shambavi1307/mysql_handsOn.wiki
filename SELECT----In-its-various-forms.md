@@ -12,4 +12,8 @@ Example: select * from persons where City = "Bengaluru" and marks > 20
 
 ![image](https://github.com/shambavi1307/mysql_handsOn/assets/141352471/380d5667-7ad3-4efe-a137-89317eeb109c)
 
+### Query 3: Max Min difference -- calculate difference between max and min of a column from a table<br /><br />
+Example:  Select(max(marks)-min(marks)) from persons;
+
+![image](https://github.com/shambavi1307/mysql_handsOn/assets/141352471/93b83be7-bf03-4f1c-b686-db85c4062fd6)
 
